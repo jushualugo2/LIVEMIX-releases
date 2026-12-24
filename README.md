@@ -49,6 +49,7 @@ On that page, under **Assets**, choose the file for your computer:
 - Stream to up to five places at once: YouTube, Facebook, Twitch or your own server
 - Record in MP4, and each input in a file of its own for editing later
 - Displays, LED walls, TVs and projectors, with a multiview for the operator
+- Several displays as one wide picture, and slices: any piece of the picture anywhere on a display, turned, with pulled corners or cut to a shape, for LED walls in parts
 - NDI, OMT (Windows) and SRT: the show, or any single input with its own sound, to another PC
 - A web page for phones, tablets and TVs on your network, live with almost no delay
 - Virtual camera for Zoom, Teams and Google Meet (Windows, needs OBS Studio installed)
