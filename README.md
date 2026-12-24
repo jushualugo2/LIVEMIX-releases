@@ -1,2 +1,76 @@
-# LIVEMIX-releases
-LIVEMIX installers and updates
+# LIVEMIX
+
+**LIVEMIX is a live video switcher for Windows and Mac: mix your cameras, videos, slides and titles, then stream, record and show them on any screen.** For events, churches, sports, schools and online shows.
+
+## [Download the newest version](https://github.com/jushualugo2/LIVEMIX-releases/releases/latest)
+
+On that page, under **Assets**, choose the file for your computer:
+
+| Your computer | File that ends in |
+| --- | --- |
+| Windows | **.exe** |
+| Mac with Apple silicon (M1 or newer) | **mac-arm64.dmg** |
+| Mac with Intel | **mac-x64.dmg** |
+
+- **Windows** may show a SmartScreen warning, because the installer is not code-signed: More info → Run anyway.
+- **On a Mac**, macOS may ask you to confirm the first time, because the app is not notarized by Apple: System Settings → Privacy & Security → Open Anyway.
+- **Updates:** on Windows, LIVEMIX downloads them by itself and installs them when you choose to restart. On a Mac, download the new file from the same page.
+
+## What LIVEMIX does
+
+**Bring in anything**
+- Cameras, capture cards, screens and windows, videos, pictures, microphones
+- NDI cameras and sources, also OMT (Windows), SRT, RTMP, RTSP and HLS streams
+- PowerPoint and PDF slides, photo folders, web pages, video playlists, countdowns and clocks
+- Remote guests: they join from a browser on a phone or computer, on the same network or over a VPN
+
+**Switch like a pro**
+- Preview and Program, with Cut, Fade, Wipe, Slide, Zoom, Merge and a T-bar you can move by hand
+- 14 ready-made animated stingers with your own colours, title and logo, or your own video as a stinger
+- Picture in picture, split screens and grids, and up to eight things on top of the show at once
+- Instant replay in slow motion, with saved clips and a highlights reel
+- Shows from 720p to 4K, upright or in a size of your own, for example for an LED wall
+
+**Titles and graphics**
+- Ready-made lower thirds, banners, scoreboards and more
+- Title Designer with layers, gradients and In / Out animations
+- Open Photoshop files (PSD) with texts that stay editable, and layouts from SVG files
+- Fill titles from a CSV file, Google Sheets or Excel
+- Scoreboard reader: LIVEMIX reads the score and the clock from a camera picture and writes them into your title
+
+**Picture and sound**
+- Adjust each input like in a photo editor: colour, looks, size, crop, blur
+- Green screen and blue screen
+- Audio mixer with levels, equalizer, noise gate, compressor and delay
+- Music and sound effects that get quieter by themselves while somebody talks
+- Separate sound mixes for the stage, another room or a translation
+
+**Send it everywhere**
+- Stream to up to five places at once: YouTube, Facebook, Twitch or your own server
+- Record in MP4, and each input in a file of its own for editing later
+- Displays, LED walls, TVs and projectors, with a multiview for the operator
+- NDI, OMT (Windows) and SRT: the show, or any single input with its own sound, to another PC
+- A web page for phones, tablets and TVs on your network, live with almost no delay
+- Virtual camera for Zoom, Teams and Google Meet (Windows, needs OBS Studio installed)
+
+**Run the show your way**
+- Control it from a phone or tablet, with an on-air light for your camera operators
+- Keyboard, MIDI and Stream Deck (through Bitfocus Companion), macros, and a rundown with times
+- PTZ cameras over NDI or VISCA, with presets
+- Warnings when something goes wrong: no sound, a lost stream, a full disk
+- Your show is saved by itself, and everything is there again when you open LIVEMIX
+
+## What you need
+
+- Windows (64-bit), or a Mac with Apple silicon or Intel. A computer with its own graphics card is best for many cameras or several streams.
+- An activation key. The first time you open LIVEMIX it shows a computer ID: send it to the person who gave you LIVEMIX, and you get a key back.
+- For NDI: NDI Tools from ndi.video, free.
+- For PowerPoint files: PowerPoint or LibreOffice on the same computer. PDF files work without them.
+
+## Good to know on a Mac
+
+- Streaming and recording need FFmpeg. With Homebrew, open Terminal and run: **brew install ffmpeg**.
+- OMT and the virtual camera are only in the Windows version.
+- SRT outputs need an FFmpeg that was built with SRT. The one from Homebrew may not be.
+
+What changed in each version: [all releases](https://github.com/jushualugo2/LIVEMIX-releases/releases)
