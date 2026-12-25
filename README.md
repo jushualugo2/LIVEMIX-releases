@@ -12,6 +12,8 @@ On that page, under **Assets**, choose the file for your computer:
 | Mac with Apple silicon (M1 or newer) | **mac-arm64.dmg** |
 | Mac with Intel | **mac-x64.dmg** |
 
+**On a Mac, for now:** 1.4.0 is out for Windows, and the Mac version follows. Until then, download [LIVEMIX 1.3.0](https://github.com/jushualugo2/LIVEMIX-releases/releases/tag/v1.3.0).
+
 - **Windows** may show a SmartScreen warning, because the installer is not code-signed: More info → Run anyway.
 - **On a Mac**, macOS may ask you to confirm the first time, because the app is not notarized by Apple: System Settings → Privacy & Security → Open Anyway.
 - **Updates:** on Windows, LIVEMIX downloads them by itself and installs them when you choose to restart. On a Mac, download the new file from the same page.
@@ -21,27 +23,28 @@ On that page, under **Assets**, choose the file for your computer:
 **Bring in anything**
 - Cameras, capture cards, screens and windows, videos, pictures, microphones
 - NDI cameras and sources, also OMT (Windows), SRT, RTMP, RTSP and HLS streams
-- PowerPoint and PDF slides, photo folders, web pages, video playlists, countdowns and clocks
+- PowerPoint and PDF slides, photo folders, video playlists, countdowns and clocks
+- Web pages and YouTube in up to 60 pictures a second: find the video in a small browser inside LIVEMIX, viewers see only the page
 - Remote guests: they join from a browser on a phone or computer, on the same network or over a VPN
 
 **Switch like a pro**
 - Preview and Program, with Cut, Fade, Wipe, Slide, Zoom, Merge and a T-bar you can move by hand
 - 14 ready-made animated stingers with your own colours, title and logo, or your own video as a stinger
-- Picture in picture, split screens and grids, and up to eight things on top of the show at once
+- Picture in picture, split screens and grids, and up to eight things on top of the show at once, with the numbers 1–8 under every input
 - Instant replay in slow motion, with saved clips and a highlights reel
 - Shows from 720p to 4K, upright or in a size of your own, for example for an LED wall
 
 **Titles and graphics**
-- Ready-made lower thirds, banners, scoreboards and more
+- 85 ready-made titles: lower thirds, tickers, song words, scoreboards, line-ups, countdowns and more
 - Title Designer with layers, gradients and In / Out animations
 - Open Photoshop files (PSD) with texts that stay editable, and layouts from SVG files
 - Fill titles from a CSV file, Google Sheets or Excel
 - Scoreboard reader: LIVEMIX reads the score and the clock from a camera picture and writes them into your title
 
 **Picture and sound**
-- Adjust each input like in a photo editor: colour, looks, size, crop, blur
+- Adjust each input like in a photo editor: double-click it for a big picture with colour, looks, size, crop, shadow and blur beside it, as sliders or typed numbers
 - Green screen and blue screen
-- Audio mixer with levels, equalizer, noise gate, compressor and delay
+- Audio mixer in percent, with levels, equalizer, noise gate, compressor and delay
 - Music and sound effects that get quieter by themselves while somebody talks
 - Separate sound mixes for the stage, another room or a translation
 
@@ -60,6 +63,7 @@ On that page, under **Assets**, choose the file for your computer:
 - PTZ cameras over NDI or VISCA, with presets
 - Warnings when something goes wrong: no sound, a lost stream, a full disk
 - Your show is saved by itself, and everything is there again when you open LIVEMIX
+- Four colour themes, or your own colours
 
 ## What you need
 
