@@ -12,7 +12,7 @@ On that page, under **Assets**, choose the file for your computer:
 | Mac with Apple silicon (M1 or newer) | **mac-arm64.dmg** |
 | Mac with Intel | **mac-x64.dmg** |
 
-**On a Mac, for now:** 1.4.0 is out for Windows, and the Mac version follows. Until then, download [LIVEMIX 1.3.0](https://github.com/jushualugo2/LIVEMIX-releases/releases/tag/v1.3.0).
+**On a Mac, for now:** The newest version is out for Windows, and the Mac version follows. Until then, download [LIVEMIX 1.3.0](https://github.com/jushualugo2/LIVEMIX-releases/releases/tag/v1.3.0).
 
 - **Windows** may show a SmartScreen warning, because the installer is not code-signed: More info → Run anyway.
 - **On a Mac**, macOS may ask you to confirm the first time, because the app is not notarized by Apple: System Settings → Privacy & Security → Open Anyway.
@@ -29,17 +29,19 @@ On that page, under **Assets**, choose the file for your computer:
 
 **Switch like a pro**
 - Preview and Program, with Cut, Fade, Wipe, Slide, Zoom, Merge and a T-bar you can move by hand
-- 14 ready-made animated stingers with your own colours, title and logo, or your own video as a stinger
+- 72 ready-made stingers with your own colours, words, logo and background, a designer to change them or make your own, or your own video as a stinger
 - Picture in picture, split screens and grids, and up to eight things on top of the show at once, with the numbers 1–8 under every input
 - Instant replay in slow motion, with saved clips and a highlights reel
 - Shows from 720p to 4K, upright or in a size of your own, for example for an LED wall
 
 **Titles and graphics**
-- 85 ready-made titles: lower thirds, tickers, song words, scoreboards, line-ups, countdowns and more
+- 105 ready-made titles: lower thirds, tickers, song words, scoreboards, line-ups, countdowns, e-sports and more
 - Title Designer with layers, gradients and In / Out animations
-- Open Photoshop files (PSD) with texts that stay editable, and layouts from SVG files
+- Open Photoshop files (PSD) with texts that stay editable, and layouts from Photoshop or SVG files
+- GIFs, animated PNG and WebP, and rows of numbered pictures, with their see-through parts
 - Fill titles from a CSV file, Google Sheets or Excel
 - Scoreboard reader: LIVEMIX reads the score and the clock from a camera picture and writes them into your title
+- Game Data for Mobile Legends: draft, names, score, gold and kills read from the picture of the match, for ready-made overlays in four looks or your own from Photoshop
 
 **Picture and sound**
 - Adjust each input like in a photo editor: double-click it for a big picture with colour, looks, size, crop, shadow and blur beside it, as sliders or typed numbers
@@ -53,7 +55,7 @@ On that page, under **Assets**, choose the file for your computer:
 - Record in MP4, and each input in a file of its own for editing later
 - Displays, LED walls, TVs and projectors, with a multiview for the operator
 - Several displays as one wide picture, and slices: any piece of the picture anywhere on a display, turned, with pulled corners or cut to a shape, for LED walls in parts
-- NDI, OMT (Windows) and SRT: the show, or any single input with its own sound, to another PC
+- NDI, OMT (Windows) and SRT: the show, or any single input with its own sound, to another PC, over NDI and OMT also with a transparent background
 - A web page for phones, tablets and TVs on your network, live with almost no delay
 - Virtual camera for Zoom, Teams and Google Meet (Windows, needs OBS Studio installed)
 
@@ -63,6 +65,7 @@ On that page, under **Assets**, choose the file for your computer:
 - PTZ cameras over NDI or VISCA, with presets
 - Warnings when something goes wrong: no sound, a lost stream, a full disk
 - Your show is saved by itself, and everything is there again when you open LIVEMIX
+- Inputs in groups with names and colours, and guide lines on Preview that only you see
 - Four colour themes, or your own colours
 
 ## What you need
