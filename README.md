@@ -22,7 +22,7 @@ On that page, under **Assets**, choose the file for your computer:
 
 **Bring in anything**
 - Cameras, capture cards, screens and windows, videos, pictures, microphones
-- NDI cameras and sources, also OMT (Windows), SRT, RTMP, RTSP and HLS streams
+- NDI cameras and sources, also a phone as a camera over Wi-Fi, OMT (Windows), SRT, RTMP, RTSP and HLS streams
 - PowerPoint and PDF slides, photo folders, video playlists, countdowns and clocks
 - Web pages and YouTube in up to 60 pictures a second: find the video in a small browser inside LIVEMIX, viewers see only the page
 - Remote guests: they join from a browser on a phone or computer, on the same network or over a VPN
@@ -31,7 +31,7 @@ On that page, under **Assets**, choose the file for your computer:
 - Preview and Program, with Cut, Fade, Wipe, Slide, Zoom, Merge and a T-bar you can move by hand
 - 72 ready-made stingers with your own colours, words, logo and background, a designer to change them or make your own, or your own video as a stinger
 - Picture in picture, split screens and grids, and up to eight things on top of the show at once, with the numbers 1–8 under every input
-- Instant replay in slow motion, with saved clips and a highlights reel
+- Instant replay in slow motion from up to four cameras, with saved clips and a highlights reel
 - Shows from 720p to 4K, upright or in a size of your own, for example for an LED wall
 
 **Titles and graphics**
