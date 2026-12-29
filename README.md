@@ -22,6 +22,7 @@ On that page, under **Assets**, choose the file for your computer:
 
 **Bring in anything**
 - Cameras, capture cards, screens and windows, videos, pictures, microphones
+- A captured window on Windows with only its own sound: a game without your music or calls
 - NDI cameras and sources, also a phone as a camera over Wi-Fi, OMT (Windows), SRT, RTMP, RTSP and HLS streams
 - PowerPoint and PDF slides, photo folders, video playlists, countdowns and clocks
 - Web pages and YouTube in up to 60 pictures a second: find the video in a small browser inside LIVEMIX, viewers see only the page
