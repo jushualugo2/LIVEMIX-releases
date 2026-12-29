@@ -40,7 +40,7 @@ On that page, under **Assets**, choose the file for your computer:
 - Open Photoshop files (PSD) with texts that stay editable, and layouts from Photoshop or SVG files
 - GIFs, animated PNG and WebP, and rows of numbered pictures, with their see-through parts
 - Fill titles from a CSV file, Google Sheets or Excel
-- Scoreboard reader: LIVEMIX reads the score and the clock from a camera picture and writes them into your title
+- Scoreboard reader: LIVEMIX reads the score and the clock from a camera picture, on Windows also names and words, and writes them into your title
 - Game Data for Mobile Legends: draft, names, score, gold and kills read from the picture of the match, for ready-made overlays in four looks or your own from Photoshop
 
 **Picture and sound**
@@ -64,7 +64,7 @@ On that page, under **Assets**, choose the file for your computer:
 - Keyboard, MIDI and Stream Deck (through Bitfocus Companion), macros, and a rundown with times
 - PTZ cameras over NDI or VISCA, with presets
 - Warnings when something goes wrong: no sound, a lost stream, a full disk
-- Your show is saved by itself, and everything is there again when you open LIVEMIX
+- Your show is saved by itself, and everything is there again when you open LIVEMIX. After a crash it opens again by itself
 - Inputs in groups with names and colours, and guide lines on Preview that only you see
 - Four colour themes, or your own colours
 
@@ -73,6 +73,7 @@ On that page, under **Assets**, choose the file for your computer:
 - Windows (64-bit), or a Mac with Apple silicon or Intel. A computer with its own graphics card is best for many cameras or several streams.
 - An activation key. The first time you open LIVEMIX it shows a computer ID: send it to the person who gave you LIVEMIX, and you get a key back.
 - For NDI: NDI Tools from ndi.video, free.
+- For names and words in the scoreboard reader (Windows): Microsoft's Visual C++ Runtime, free. Many PCs have it already, and LIVEMIX offers the download when it is missing.
 - For PowerPoint files: PowerPoint or LibreOffice on the same computer. PDF files work without them.
 
 ## Good to know on a Mac
