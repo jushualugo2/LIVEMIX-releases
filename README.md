@@ -62,6 +62,7 @@ On that page, under **Assets**, choose the file for your computer:
 
 **Run the show your way**
 - Control it from a phone or tablet, with an on-air light for your camera operators
+- Cameras with a light of their own (tally) get it by themselves over NDI and OMT, and SRT camera apps that ask vMix for it: red on air, green when next
 - Keyboard, MIDI and Stream Deck (through Bitfocus Companion), macros, and a rundown with times
 - PTZ cameras over NDI or VISCA, with presets
 - Warnings when something goes wrong: no sound, a lost stream, a full disk
