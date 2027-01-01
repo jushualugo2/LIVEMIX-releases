@@ -16,8 +16,6 @@ On that page, under **Assets**, choose the file for your computer:
 - **On a Mac**, macOS may ask you to confirm the first time, because the app is not notarized by Apple: System Settings → Privacy & Security → Open Anyway.
 - **Updates:** on Windows, LIVEMIX downloads them by itself and installs them when you choose to restart. On a Mac, download the new file from the same page.
 
-**On a Mac, for now:** The newest version is out for Windows, and the Mac version follows. Until then, download [LIVEMIX 1.10.1](https://github.com/jushualugo2/LIVEMIX-releases/releases/tag/v1.10.1).
-
 ## What LIVEMIX does
 
 **Bring in anything**
@@ -83,10 +81,10 @@ On that page, under **Assets**, choose the file for your computer:
 ## Good to know on a Mac
 
 - Streaming and recording need FFmpeg. With Homebrew, open Terminal and run: **brew install ffmpeg**.
-- LIVEMIX 1.10.1 was tested on a Mac with Apple silicon and macOS 26, with test pictures, not with real cameras. The Intel version could only be tested in part: try it before a show.
+- This version was tested on a Mac with Apple silicon and macOS 26, with test pictures, not with real cameras. The Intel version could only be tested in part: try it before a show.
 - OMT comes with LIVEMIX. Its makers promise it for macOS 15 or newer on Apple silicon. On an older Mac or one with Intel, try it before a show.
 - macOS 15 and newer asks once whether LIVEMIX may find devices on your local network: allow it, or NDI and OMT cameras are not found.
-- Only in the Windows version: the virtual camera, names and words in the scoreboard reader, and the sound of one program alone.
+- Only in the Windows version: the virtual camera, names and words in the scoreboard reader, the sound of one program or open app alone, and the GPU number in the top bar.
 - SRT outputs need an FFmpeg that was built with SRT. The one from Homebrew may not be.
 
 What changed in each version: [all releases](https://github.com/jushualugo2/LIVEMIX-releases/releases)
