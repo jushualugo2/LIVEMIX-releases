@@ -12,8 +12,6 @@ On that page, under **Assets**, choose the file for your computer:
 | Mac with Apple silicon (M1 or newer) | **mac-arm64.dmg** |
 | Mac with Intel | **mac-x64.dmg** |
 
-**On a Mac, for now:** The newest version is out for Windows, and the Mac version follows. Until then, download [LIVEMIX 1.3.0](https://github.com/jushualugo2/LIVEMIX-releases/releases/tag/v1.3.0).
-
 - **Windows** may show a SmartScreen warning, because the installer is not code-signed: More info → Run anyway.
 - **On a Mac**, macOS may ask you to confirm the first time, because the app is not notarized by Apple: System Settings → Privacy & Security → Open Anyway.
 - **Updates:** on Windows, LIVEMIX downloads them by itself and installs them when you choose to restart. On a Mac, download the new file from the same page.
@@ -23,7 +21,7 @@ On that page, under **Assets**, choose the file for your computer:
 **Bring in anything**
 - Cameras, capture cards, screens and windows, videos, pictures, microphones
 - A captured window on Windows with only its own sound: a game without your music or calls
-- NDI cameras and sources, also a phone as a camera over Wi-Fi, OMT (Windows), SRT, RTMP, RTSP and HLS streams
+- NDI cameras and sources, also a phone as a camera over Wi-Fi, OMT, SRT, RTMP, RTSP and HLS streams
 - PowerPoint and PDF slides, photo folders, video playlists, countdowns and clocks
 - Web pages and YouTube in up to 60 pictures a second: find the video in a small browser inside LIVEMIX, viewers see only the page
 - Remote guests: they join from a browser on a phone or computer, on the same network or over a VPN
@@ -56,7 +54,7 @@ On that page, under **Assets**, choose the file for your computer:
 - Record in MP4, and each input in a file of its own for editing later
 - Displays, LED walls, TVs and projectors, with a multiview for the operator
 - Several displays as one wide picture, and slices: any piece of the picture anywhere on a display, turned, with pulled corners or cut to a shape, for LED walls in parts
-- NDI, OMT (Windows) and SRT: the show, or any single input with its own sound, to another PC, over NDI and OMT also with a transparent background
+- NDI, OMT and SRT: the show, or any single input with its own sound, to another PC, over NDI and OMT also with a transparent background
 - A web page for phones, tablets and TVs on your network, live with almost no delay
 - Virtual camera for Zoom, Teams and Google Meet (Windows, needs OBS Studio installed)
 
@@ -81,7 +79,10 @@ On that page, under **Assets**, choose the file for your computer:
 ## Good to know on a Mac
 
 - Streaming and recording need FFmpeg. With Homebrew, open Terminal and run: **brew install ffmpeg**.
-- OMT and the virtual camera are only in the Windows version.
+- This version was tested on a Mac with Apple silicon and macOS 26, with test pictures, not with real cameras. The Intel version could only be tested in part: try it before a show.
+- OMT comes with LIVEMIX. Its makers promise it for macOS 15 or newer on Apple silicon. On an older Mac or one with Intel, try it before a show.
+- macOS 15 and newer asks once whether LIVEMIX may find devices on your local network: allow it, or NDI and OMT cameras are not found.
+- Only in the Windows version: the virtual camera, names and words in the scoreboard reader, and the sound of one program alone.
 - SRT outputs need an FFmpeg that was built with SRT. The one from Homebrew may not be.
 
 What changed in each version: [all releases](https://github.com/jushualugo2/LIVEMIX-releases/releases)
