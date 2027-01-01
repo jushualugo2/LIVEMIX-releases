@@ -16,13 +16,16 @@ On that page, under **Assets**, choose the file for your computer:
 - **On a Mac**, macOS may ask you to confirm the first time, because the app is not notarized by Apple: System Settings → Privacy & Security → Open Anyway.
 - **Updates:** on Windows, LIVEMIX downloads them by itself and installs them when you choose to restart. On a Mac, download the new file from the same page.
 
+**On a Mac, for now:** The newest version is out for Windows, and the Mac version follows. Until then, download [LIVEMIX 1.10.1](https://github.com/jushualugo2/LIVEMIX-releases/releases/tag/v1.10.1).
+
 ## What LIVEMIX does
 
 **Bring in anything**
 - Cameras, capture cards, screens and windows, videos, pictures, microphones
-- A captured window on Windows with only its own sound: a game without your music or calls
+- A captured window on Windows with only its own sound, or only the sound of an open app: a game without your music or calls
 - NDI cameras and sources, also a phone as a camera over Wi-Fi, OMT, SRT, RTMP, RTSP and HLS streams
 - PowerPoint and PDF slides, photo folders, video playlists, countdowns and clocks
+- Videos and playlists in slow or fast motion, from 25 to 200 %
 - Web pages and YouTube in up to 60 pictures a second: find the video in a small browser inside LIVEMIX, viewers see only the page
 - Remote guests: they join from a browser on a phone or computer, on the same network or over a VPN
 
@@ -45,7 +48,8 @@ On that page, under **Assets**, choose the file for your computer:
 **Picture and sound**
 - Adjust each input like in a photo editor: double-click it for a big picture with colour, looks, size, crop, shadow and blur beside it, as sliders or typed numbers
 - Green screen and blue screen
-- Audio mixer in percent, with levels, equalizer, noise gate, compressor and delay
+- Audio mixer in percent, with levels, equalizer, noise reduction, noise gate, compressor and delay, and a mute button on every input
+- Stereo, mono, or only the left or right side of an input, and stereo or mono for each sound output
 - Music and sound effects that get quieter by themselves while somebody talks
 - Separate sound mixes for the stage, another room or a translation
 
@@ -56,17 +60,17 @@ On that page, under **Assets**, choose the file for your computer:
 - Several displays as one wide picture, and slices: any piece of the picture anywhere on a display, turned, with pulled corners or cut to a shape, for LED walls in parts
 - NDI, OMT and SRT: the show, or any single input with its own sound, to another PC, over NDI and OMT also with a transparent background
 - A web page for phones, tablets and TVs on your network, live with almost no delay
-- Virtual camera for Zoom, Teams and Google Meet (Windows, needs OBS Studio installed)
+- LIVEMIX Virtual Camera: other programs use your show as a camera (Windows 11; on Windows 10 with OBS Studio installed)
 
 **Run the show your way**
 - Control it from a phone or tablet, with an on-air light for your camera operators
 - Cameras with a light of their own (tally) get it by themselves over NDI and OMT, and SRT camera apps that ask vMix for it: red on air, green when next
 - Keyboard, MIDI and Stream Deck (through Bitfocus Companion), macros, and a rundown with times
 - PTZ cameras over NDI or VISCA, with presets
-- Warnings when something goes wrong: no sound, a lost stream, a full disk
+- Warnings when something goes wrong: no sound, a lost stream, a full disk, and how busy the processor and the graphics card are (Windows)
 - Your show is saved by itself, and everything is there again when you open LIVEMIX. After a crash it opens again by itself
 - Inputs in groups with names and colours, and guide lines on Preview that only you see
-- Four colour themes, or your own colours
+- Four colour themes, or your own colour for each part of the window
 
 ## What you need
 
@@ -79,7 +83,7 @@ On that page, under **Assets**, choose the file for your computer:
 ## Good to know on a Mac
 
 - Streaming and recording need FFmpeg. With Homebrew, open Terminal and run: **brew install ffmpeg**.
-- This version was tested on a Mac with Apple silicon and macOS 26, with test pictures, not with real cameras. The Intel version could only be tested in part: try it before a show.
+- LIVEMIX 1.10.1 was tested on a Mac with Apple silicon and macOS 26, with test pictures, not with real cameras. The Intel version could only be tested in part: try it before a show.
 - OMT comes with LIVEMIX. Its makers promise it for macOS 15 or newer on Apple silicon. On an older Mac or one with Intel, try it before a show.
 - macOS 15 and newer asks once whether LIVEMIX may find devices on your local network: allow it, or NDI and OMT cameras are not found.
 - Only in the Windows version: the virtual camera, names and words in the scoreboard reader, and the sound of one program alone.
